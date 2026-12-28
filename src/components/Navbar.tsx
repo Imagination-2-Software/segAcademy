@@ -196,7 +196,7 @@ const blogNavData = [
 const moreNavData = {
   download: {
     label: "Download",
-    description: "Official documents & examination admit cards",
+    description: "Official documents & prospectus",
     icon: Download,
     items: [
       {
@@ -204,13 +204,6 @@ const moreNavData = {
         href: "/download",
         description: "Official prospectus, curriculum & registration forms",
         icon: FileText,
-        internal: true,
-      },
-      {
-        label: "Download Admit Card",
-        href: "/download-admit-card",
-        description: "Official student examination hall tickets & admit cards",
-        icon: Award,
         internal: true,
       },
     ],
@@ -772,7 +765,7 @@ export function Navbar() {
                             Download
                           </p>
                           <p className="text-[10px] text-slate-500 truncate">
-                            Prospectus &amp; admit cards
+                            Official prospectus &amp; forms
                           </p>
                         </div>
                       </div>
