@@ -516,15 +516,31 @@ export function Hero() {
                         className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.01]"
                       />
 
+                      {/* Top-Left SEG Academy Existing Logo Branding */}
+                      <div className="pointer-events-none absolute top-3 left-3 sm:top-4 sm:left-4 z-10 rounded-xl bg-white/95 px-2.5 py-1.5 shadow-md backdrop-blur-md border border-white/80">
+                        <img
+                          src="/SEGAcademy%20Training%20Workshop%20Logo.png?v=2"
+                          alt="SEG Academy"
+                          className="h-6 sm:h-7 w-auto object-contain"
+                        />
+                      </div>
+
                       {/* Refined Cinematic Vignette Overlay (Darkened Edges & Corners) */}
                       <div
                         aria-hidden
-                        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_42%,rgba(0,0,0,0.42)_100%)] shadow-[inset_0_0_50px_rgba(0,0,0,0.35)]"
+                        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_45%,rgba(0,0,0,0.38)_100%)]"
                       />
+
+                      {/* Bottom Subtle Dark Fade + One-Line Motivational Text */}
                       <div
                         aria-hidden
-                        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-black/15"
+                        className="pointer-events-none absolute inset-x-0 bottom-0 h-24 sm:h-28 bg-gradient-to-t from-black/80 via-black/35 to-transparent"
                       />
+                      <div className="pointer-events-none absolute inset-x-4 bottom-3 sm:bottom-4 z-10 text-center">
+                        <p className="text-[11px] sm:text-xs font-medium tracking-wide text-white/95 drop-shadow-sm truncate">
+                          Learn with Discipline. Trade with Confidence.
+                        </p>
+                      </div>
 
                       {/* Center 3 Minimal iPhone-style Buttons (Ultra-compact & Translucent) */}
                       <div className="absolute inset-0 flex items-center justify-center z-10 pointer-events-none">
