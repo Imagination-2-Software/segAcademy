@@ -29,14 +29,14 @@ export function CourseCard({
       className="group flex h-full flex-col overflow-hidden rounded-3xl border border-border bg-card shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-gold/40 hover:shadow-lift cursor-pointer"
     >
       {/* Official Portrait Course Poster Container */}
-      <div className="relative aspect-[4/5] w-full overflow-hidden rounded-t-3xl bg-[#0b0318] p-2 flex items-center justify-center border-b border-border/40">
+      <div className="relative aspect-[11/12] w-full overflow-hidden rounded-t-3xl bg-white flex items-center justify-center border-b border-border/50">
         <img
           src={course.image}
           alt={`${course.fullName || course.name} - Official course poster at SEG Academy`}
           width={600}
-          height={750}
+          height={655}
           loading="lazy"
-          className="h-full w-full object-contain rounded-xl transition-transform duration-300 group-hover:scale-[1.02]"
+          className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-[1.02]"
         />
       </div>
 
