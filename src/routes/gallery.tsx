@@ -134,19 +134,18 @@ function GalleryPage() {
                 </p>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+              <div className="columns-1 sm:columns-2 lg:columns-3 gap-5 sm:gap-6">
                 {galleryImages.map((img, idx) => (
                   <button
                     key={img.src}
                     type="button"
                     onClick={() => setSelectedIndex(idx)}
-                    className="group relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#E5DDF0] bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lift cursor-pointer text-left"
+                    className="group relative mb-5 sm:mb-6 block w-full break-inside-avoid overflow-hidden rounded-2xl border border-[#E5DDF0] bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lift cursor-pointer text-left"
                   >
                     <img
                       src={img.src}
                       alt={img.alt}
-                      loading="lazy"
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      className="block w-full h-auto transition-transform duration-500 group-hover:scale-[1.03]"
                     />
                     <div
                       aria-hidden
