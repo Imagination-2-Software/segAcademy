@@ -50,26 +50,11 @@ export function EnquiryModal() {
   const nameInputRef = useRef<HTMLInputElement>(null);
   const previousFocusRef = useRef<HTMLElement | null>(null);
 
-  // 1. Automatic 5-second delay popup (only once per session)
+  // 1. Automatic 5-second delay popup on every page load / refresh
   useEffect(() => {
-    // Check if already shown during this browser session
-    try {
-      const hasSeen = sessionStorage.getItem("seg_enquiry_popup_seen");
-      if (hasSeen) return;
-    } catch {
-      // Ignore storage restrictions
-    }
-
     const timer = setTimeout(() => {
-      try {
-        if (!sessionStorage.getItem("seg_enquiry_popup_seen")) {
-          sessionStorage.setItem("seg_enquiry_popup_seen", "true");
-          previousFocusRef.current = document.activeElement as HTMLElement;
-          setIsOpen(true);
-        }
-      } catch {
-        setIsOpen(true);
-      }
+      previousFocusRef.current = document.activeElement as HTMLElement;
+      setIsOpen(true);
     }, 5000);
 
     // Support manual trigger via custom event
@@ -118,10 +103,6 @@ export function EnquiryModal() {
 
   const handleClose = () => {
     setIsOpen(false);
-    // Mark as seen so closing never triggers it again in this session
-    try {
-      sessionStorage.setItem("seg_enquiry_popup_seen", "true");
-    } catch {}
   };
 
   const handleChange = (
