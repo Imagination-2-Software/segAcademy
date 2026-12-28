@@ -11,7 +11,6 @@ import {
   Layers,
   ArrowUpRight,
   Compass,
-  GraduationCap,
   Cpu,
   Code2,
 } from "lucide-react";
@@ -21,7 +20,7 @@ import { brand } from "@/data/seg";
 
 const title = "Our Ecosystem • Subsidiary Brands | SEG Academy";
 const description =
-  "Explore the diverse brands associated with SEG Academy: CareerDhara, Shorai, I2S – Imagination 2 Software, and Techogies – The Code School. Each building high-impact education, technology and software solutions.";
+  "Explore the diverse brands associated with SEG Academy: Shorai, I2S – Imagination 2 Software, and Techogies – The Code School. Each building high-impact education, technology and software solutions.";
 
 export const Route = createFileRoute("/subsidiary-brands")({
   head: () => ({
@@ -57,30 +56,8 @@ export interface EcosystemBrand {
 
 export const ecosystemBrands: EcosystemBrand[] = [
   {
-    id: "careerdhara",
-    number: "01",
-    name: "CareerDhara",
-    tagline: "Career with Clarity. Sahi College, Sahi Career.",
-    category: "CAREER GUIDANCE & ADMISSIONS",
-    description:
-      "CareerDhara helps students and parents make informed education and career decisions through personalised counselling and college admission guidance. Its services cover programmes including B.Tech, MBA, PGDM, MBBS, BBA, BCA, M.Tech and MCA, with guidance around entrance exams, academic profiles, scholarships and college selection.",
-    highlights: [
-      "Career Counselling",
-      "College Admissions",
-      "Academic Guidance",
-      "College Selection",
-    ],
-    logo: "/brands/careerdhara-logo.png",
-    websiteUrl: "https://careerdhara.com/",
-    buttonText: "VISIT CAREERDHARA ",
-    accentColor: "#059669",
-    glowColor: "rgba(5, 150, 105, 0.15)",
-    icon: GraduationCap,
-    badgeLabel: "Guidance & Admissions",
-  },
-  {
     id: "shorai",
-    number: "02",
+    number: "01",
     name: "Shorai",
     tagline: "Innovation Labs, AI & K–12 STEM Excellence",
     category: "IT EDUCATION & DIGITAL SKILLS",
@@ -102,7 +79,7 @@ export const ecosystemBrands: EcosystemBrand[] = [
   },
   {
     id: "i2s",
-    number: "03",
+    number: "02",
     name: "I2S – Imagination 2 Software",
     tagline: "Build Faster. Grow Smarter. Scale with AI.",
     category: "SOFTWARE DEVELOPMENT & AI SOLUTIONS",
@@ -124,7 +101,7 @@ export const ecosystemBrands: EcosystemBrand[] = [
   },
   {
     id: "techogies",
-    number: "04",
+    number: "03",
     name: "Techogies – The Code School",
     tagline: "Industry-Ready Software Engineering & Mentorship",
     category: "DEVELOPER EDUCATION & CAREER DEVELOPMENT",
@@ -437,7 +414,7 @@ export function SubsidiaryBrandsPage() {
               </h2>
               <p className="text-sm sm:text-base text-white/80 max-w-2xl mx-auto leading-relaxed">
                 From technical stock market trading at SEG Academy to AI systems, K–12 innovation
-                laboratories and career admissions, our ecosystem partners drive measurable real-world
+                laboratories and developer engineering, our ecosystem partners drive measurable real-world
                 outcomes for learners and modern enterprises.
               </p>
               <div className="pt-3 flex flex-wrap justify-center gap-3">
