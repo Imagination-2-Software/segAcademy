@@ -152,9 +152,9 @@ function WhyChooseSegPage() {
               alt="SEG Academy interior trading lab in Varanasi"
               className="h-full w-full object-cover"
             />
-            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#241038]/85 via-transparent to-transparent p-5 text-white">
-              <p className="font-bold text-sm">Varanasi Flagship Trading Lab</p>
-              <p className="text-xs text-white/80">Sigra - Mahmoorganj Executive Facility</p>
+            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#160826]/95 via-[#160826]/75 to-transparent pt-14 p-5 text-white">
+              <p className="font-bold text-sm drop-shadow-sm">Varanasi Flagship Trading Lab</p>
+              <p className="text-xs text-white/90 drop-shadow-sm">Sigra - Mahmoorganj Executive Facility</p>
             </div>
           </div>
         </div>
@@ -210,9 +210,9 @@ function WhyChooseSegPage() {
                 alt="Faculty mentoring student at SEG Academy"
                 className="h-full w-full object-cover"
               />
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#241038]/85 via-transparent to-transparent p-5 text-white">
-                <p className="font-bold text-sm">Direct Mentorship Culture</p>
-                <p className="text-xs text-white/80">Personal trade journal reviews and strategy refinement</p>
+              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#160826]/95 via-[#160826]/75 to-transparent pt-14 p-5 text-white">
+                <p className="font-bold text-sm drop-shadow-sm">Direct Mentorship Culture</p>
+                <p className="text-xs text-white/90 drop-shadow-sm">Personal trade journal reviews and strategy refinement</p>
               </div>
             </div>
 
