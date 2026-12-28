@@ -22,7 +22,7 @@ import {
   Building2,
 } from "lucide-react";
 import marketInterface from "@/assets/market-interface.jpg";
-import mentor from "@/assets/mentor.jpg";
+import whySegTrainer from "@/assets/why-seg-trainer.jpg";
 import academyExterior from "@/assets/academy-exterior.jpg";
 import academyInterior from "@/assets/academy-interior.jpg";
 import heroClassroom from "@/assets/hero-classroom.jpg";
@@ -115,10 +115,10 @@ export function WhySeg() {
         <Reveal className="lg:sticky lg:top-28">
           <div className="overflow-hidden rounded-3xl border border-border shadow-card">
             <img
-              src={mentor}
-              alt="Mentor guiding learners through market concepts at SEG Academy"
-              width={1000}
-              height={1100}
+              src={whySegTrainer}
+              alt="Mentor guiding learners through live market charts at SEG Academy"
+              width={900}
+              height={1200}
               loading="lazy"
               className="h-full w-full object-cover"
             />
