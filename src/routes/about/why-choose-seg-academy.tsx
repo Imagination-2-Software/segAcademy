@@ -16,7 +16,7 @@ import {
 import { AboutPageLayout } from "@/components/about/AboutPageLayout";
 import { brand, rating, whyBenefits } from "@/data/seg";
 import mentorImg from "@/assets/mentor.jpg";
-import academyInteriorImg from "@/assets/academy-interior.jpg";
+import tradingLabImg from "@/assets/trading-lab-classroom.jpg";
 import marketInterfaceImg from "@/assets/market-interface.jpg";
 
 const title = "Why Choose SEG Academy? | Institutional Advantages";
@@ -148,7 +148,7 @@ function WhyChooseSegPage() {
 
           <div className="relative overflow-hidden rounded-3xl border border-[#E5DDF0] shadow-xl">
             <img
-              src={academyInteriorImg}
+              src={tradingLabImg}
               alt="SEG Academy interior trading lab in Varanasi"
               className="h-full w-full object-cover"
             />
