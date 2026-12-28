@@ -511,8 +511,8 @@ export function Hero() {
                     <div className="relative h-full w-full">
                       {/* High-Quality User Thumbnail Image */}
                       <img
-                        src="/thumbnail.png"
-                        alt="SEG Academy - Know About Us"
+                        src="/6075375774891446861.jpg"
+                        alt="SEG Academy - Student Certification & Classroom"
                         className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.01]"
                       />
 
