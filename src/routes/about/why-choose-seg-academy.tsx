@@ -15,7 +15,7 @@ import {
 } from "lucide-react";
 import { AboutPageLayout } from "@/components/about/AboutPageLayout";
 import { brand, rating, whyBenefits } from "@/data/seg";
-import mentorImg from "@/assets/mentor.jpg";
+import facultyPractitionerImg from "@/assets/faculty-practitioner.jpg";
 import tradingLabImg from "@/assets/trading-lab-classroom.jpg";
 import marketInterfaceImg from "@/assets/market-interface.jpg";
 
@@ -206,7 +206,7 @@ function WhyChooseSegPage() {
           <div className="relative z-10 grid gap-10 lg:grid-cols-2 items-center">
             <div className="order-2 lg:order-1 relative overflow-hidden rounded-3xl border border-[#E5DDF0] shadow-xl">
               <img
-                src={mentorImg}
+                src={facultyPractitionerImg}
                 alt="Faculty mentoring student at SEG Academy"
                 className="h-full w-full object-cover"
               />
