@@ -7,7 +7,7 @@ export function Faq() {
   const [open, setOpen] = useState<number | null>(0);
 
   return (
-    <section className="bg-sand py-20 lg:py-28">
+    <section className="bg-sand py-12 lg:py-14">
       <div className="mx-auto grid max-w-[1280px] gap-10 px-5 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16 lg:px-8">
         <Reveal>
           <h2 className="font-display text-3xl font-extrabold leading-tight text-ink sm:text-4xl">

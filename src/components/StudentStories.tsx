@@ -115,7 +115,7 @@ export function StudentStories() {
   const totalFormatted = String(testimonials.length).padStart(2, "0");
 
   return (
-    <section id="reviews" className="bg-white py-18 lg:py-24 overflow-hidden">
+    <section id="reviews" className="bg-white py-12 lg:py-14 overflow-hidden">
       <div className="mx-auto max-w-[1280px] px-5 lg:px-8">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 pb-10">

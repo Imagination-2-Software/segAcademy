@@ -94,7 +94,7 @@ export function TeamSection() {
   const currentMember = previewMembers[mobileMemberIdx];
 
   return (
-    <section id="team" className="relative overflow-hidden bg-sand/30 py-20 lg:py-28">
+    <section id="team" className="relative overflow-hidden bg-sand/30 py-12 lg:py-14">
       <div className="mx-auto max-w-[1280px] px-5 lg:px-8">
         <Reveal className="mx-auto max-w-3xl text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-brand">

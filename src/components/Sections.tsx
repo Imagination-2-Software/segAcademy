@@ -110,7 +110,7 @@ export function DarkValueSection() {
 
 export function WhySeg() {
   return (
-    <section id="why-seg" className="py-20 lg:py-28">
+    <section id="why-seg" className="pt-20 pb-12 lg:pt-28 lg:pb-14">
       <div className="mx-auto grid max-w-[1280px] items-start gap-14 px-5 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16 lg:px-8">
         <Reveal className="lg:sticky lg:top-28">
           <div className="overflow-hidden rounded-3xl border border-border shadow-card">
@@ -392,7 +392,7 @@ export function LearningAreas() {
   const translateX = currentIndex * cardStep;
 
   return (
-    <section id="services" className="py-20 lg:py-28 overflow-hidden bg-sand/30 w-full">
+    <section id="services" className="py-12 lg:py-14 overflow-hidden bg-sand/30 w-full">
       {/* Top Header Section */}
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12 text-center">
         <Reveal className="mx-auto max-w-2xl text-center">
@@ -695,7 +695,7 @@ export function AboutSection() {
 export function LocationSection() {
   const mapsLink = brand.googleShareLink;
   return (
-    <section id="contact" className="py-20 lg:py-28">
+    <section id="contact" className="py-12 lg:py-14">
       <div className="mx-auto max-w-[1280px] px-5 lg:px-8">
         <div className="grid gap-10 rounded-[2rem] border border-border bg-card p-6 shadow-card lg:grid-cols-2 lg:gap-16 lg:p-12">
           <Reveal>

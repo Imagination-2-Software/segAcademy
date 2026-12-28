@@ -246,7 +246,7 @@ export function CourseGrid() {
   const currentMobileCourse = courses[mobileCourseIdx];
 
   return (
-    <section id="courses" className="py-20 lg:py-28 overflow-hidden">
+    <section id="courses" className="py-12 lg:py-14 overflow-hidden">
       <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
         <Reveal className="mx-auto max-w-2xl text-center">
           <h2 className="font-display text-3xl font-extrabold leading-tight text-ink sm:text-5xl">

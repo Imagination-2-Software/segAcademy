@@ -4,7 +4,7 @@ import { Reveal } from "@/components/Reveal";
 
 export function FinalCta() {
   return (
-    <section className="px-5 py-20 lg:px-8 lg:py-28">
+    <section className="px-5 py-12 lg:px-8 lg:py-14">
       <Reveal className="mx-auto max-w-[1280px]">
         <div className="relative overflow-hidden rounded-[2rem] bg-ink px-6 py-16 text-center text-ink-foreground sm:px-12 lg:py-24">
           <div
