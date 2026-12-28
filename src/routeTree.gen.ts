@@ -21,6 +21,7 @@ import { Route as DownloadAdmitCardRouteImport } from './routes/download-admit-c
 import { Route as DownloadDocumentRouteImport } from './routes/download-document'
 import { Route as FranchiseEnquiryRouteImport } from './routes/franchise-enquiry'
 import { Route as FranchiseListRouteImport } from './routes/franchise-list'
+import { Route as GalleryRouteImport } from './routes/gallery'
 import { Route as LeadershipTeamRouteImport } from './routes/leadership-team'
 import { Route as MoneyMatrixRouteImport } from './routes/money-matrix'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
@@ -107,6 +108,11 @@ const FranchiseEnquiryRoute = FranchiseEnquiryRouteImport.update({
 const FranchiseListRoute = FranchiseListRouteImport.update({
   id: '/franchise-list',
   path: '/franchise-list',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GalleryRoute = GalleryRouteImport.update({
+  id: '/gallery',
+  path: '/gallery',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LeadershipTeamRoute = LeadershipTeamRouteImport.update({
@@ -267,6 +273,7 @@ export interface FileRoutesByFullPath {
   '/download-document': typeof DownloadDocumentRoute
   '/franchise-enquiry': typeof FranchiseEnquiryRoute
   '/franchise-list': typeof FranchiseListRoute
+  '/gallery': typeof GalleryRoute
   '/leadership-team': typeof LeadershipTeamRoute
   '/money-matrix': typeof MoneyMatrixRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
@@ -306,6 +313,7 @@ export interface FileRoutesByTo {
   '/download-document': typeof DownloadDocumentRoute
   '/franchise-enquiry': typeof FranchiseEnquiryRoute
   '/franchise-list': typeof FranchiseListRoute
+  '/gallery': typeof GalleryRoute
   '/leadership-team': typeof LeadershipTeamRoute
   '/money-matrix': typeof MoneyMatrixRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
@@ -347,6 +355,7 @@ export interface FileRoutesById {
   '/download-document': typeof DownloadDocumentRoute
   '/franchise-enquiry': typeof FranchiseEnquiryRoute
   '/franchise-list': typeof FranchiseListRoute
+  '/gallery': typeof GalleryRoute
   '/leadership-team': typeof LeadershipTeamRoute
   '/money-matrix': typeof MoneyMatrixRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
@@ -390,6 +399,7 @@ export interface FileRouteTypes {
     | '/download-document'
     | '/franchise-enquiry'
     | '/franchise-list'
+    | '/gallery'
     | '/leadership-team'
     | '/money-matrix'
     | '/privacy-policy'
@@ -429,6 +439,7 @@ export interface FileRouteTypes {
     | '/download-document'
     | '/franchise-enquiry'
     | '/franchise-list'
+    | '/gallery'
     | '/leadership-team'
     | '/money-matrix'
     | '/privacy-policy'
@@ -469,6 +480,7 @@ export interface FileRouteTypes {
     | '/download-document'
     | '/franchise-enquiry'
     | '/franchise-list'
+    | '/gallery'
     | '/leadership-team'
     | '/money-matrix'
     | '/privacy-policy'
@@ -511,6 +523,7 @@ export interface RootRouteChildren {
   DownloadDocumentRoute: typeof DownloadDocumentRoute
   FranchiseEnquiryRoute: typeof FranchiseEnquiryRoute
   FranchiseListRoute: typeof FranchiseListRoute
+  GalleryRoute: typeof GalleryRoute
   LeadershipTeamRoute: typeof LeadershipTeamRoute
   MoneyMatrixRoute: typeof MoneyMatrixRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
@@ -605,6 +618,13 @@ declare module '@tanstack/react-router' {
       path: '/franchise-list'
       fullPath: '/franchise-list'
       preLoaderRoute: typeof FranchiseListRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/gallery': {
+      id: '/gallery'
+      path: '/gallery'
+      fullPath: '/gallery'
+      preLoaderRoute: typeof GalleryRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/leadership-team': {
@@ -882,6 +902,7 @@ const rootRouteChildren: RootRouteChildren = {
   DownloadDocumentRoute: DownloadDocumentRoute,
   FranchiseEnquiryRoute: FranchiseEnquiryRoute,
   FranchiseListRoute: FranchiseListRoute,
+  GalleryRoute: GalleryRoute,
   LeadershipTeamRoute: LeadershipTeamRoute,
   MoneyMatrixRoute: MoneyMatrixRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,

@@ -231,9 +231,10 @@ const moreNavData = {
   },
   gallery: {
     label: "Gallery",
-    href: "https://www.segacademy.in/photos.php",
+    href: "/gallery",
     description: "Campus facilities, live trading labs & seminar archives",
     icon: Image,
+    internal: true,
   },
   mockTest: {
     label: "Mock Test",
