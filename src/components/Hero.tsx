@@ -511,17 +511,17 @@ export function Hero() {
                     <div className="relative h-full w-full">
                       {/* High-Quality User Thumbnail Image */}
                       <img
-                        src="/6075375774891446861.jpg"
+                        src="/hero-classroom-cert.jpg"
                         alt="SEG Academy - Student Certification & Classroom"
                         className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.01]"
                       />
 
-                      {/* Top-Left SEG Academy Existing Logo Branding */}
-                      <div className="pointer-events-none absolute top-3 left-3 sm:top-4 sm:left-4 z-10 rounded-xl bg-white/95 px-2.5 py-1.5 shadow-md backdrop-blur-md border border-white/80">
+                      {/* Top-Left SEG Academy Transparent PNG Logo (No white background, larger) */}
+                      <div className="pointer-events-none absolute top-3 left-3 sm:top-4 sm:left-4 z-10">
                         <img
                           src="/SEGAcademy%20Training%20Workshop%20Logo.png?v=2"
                           alt="SEG Academy"
-                          className="h-6 sm:h-7 w-auto object-contain"
+                          className="h-11 sm:h-14 md:h-16 w-auto object-contain drop-shadow-[0_2px_10px_rgba(255,255,255,0.65)]"
                         />
                       </div>
 
@@ -531,13 +531,13 @@ export function Hero() {
                         className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_45%,rgba(0,0,0,0.38)_100%)]"
                       />
 
-                      {/* Bottom Subtle Dark Fade + One-Line Motivational Text */}
+                      {/* Bottom Subtle Dark Fade + Larger One-Line Motivational Text */}
                       <div
                         aria-hidden
-                        className="pointer-events-none absolute inset-x-0 bottom-0 h-24 sm:h-28 bg-gradient-to-t from-black/80 via-black/35 to-transparent"
+                        className="pointer-events-none absolute inset-x-0 bottom-0 h-28 sm:h-32 bg-gradient-to-t from-black/85 via-black/45 to-transparent"
                       />
-                      <div className="pointer-events-none absolute inset-x-4 bottom-3 sm:bottom-4 z-10 text-center">
-                        <p className="text-[11px] sm:text-xs font-medium tracking-wide text-white/95 drop-shadow-sm truncate">
+                      <div className="pointer-events-none absolute inset-x-4 bottom-3.5 sm:bottom-4.5 z-10 text-center">
+                        <p className="text-sm sm:text-base md:text-lg font-bold tracking-wide text-white drop-shadow-[0_2px_6px_rgba(0,0,0,0.7)] truncate">
                           Learn with Discipline. Trade with Confidence.
                         </p>
                       </div>
