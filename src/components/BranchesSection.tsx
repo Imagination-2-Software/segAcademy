@@ -133,8 +133,8 @@ export function BranchesSection() {
           </p>
         </Reveal>
 
-        {/* DESKTOP & TABLET: 3-Column Grid */}
-        <div className="hidden md:grid mt-14 gap-8 lg:grid-cols-3">
+        {/* DESKTOP & TABLET: 2-Column Centered Grid */}
+        <div className="hidden md:grid mt-12 gap-8 md:grid-cols-2 max-w-4xl mx-auto">
           {branches.map((branch, i) => (
             <Reveal key={branch.id} delay={i * 70} className="h-full">
               <BranchCard branch={branch} />

@@ -622,19 +622,6 @@ export const branches: BranchLocation[] = [
     directionsUrl:
       "https://www.google.com/maps/search/?api=1&query=53+Station+Road+Rahara+Bazar+Khardah+West+Bengal+700118",
   },
-  {
-    id: "varuna-partner",
-    name: "Sunbeam Women's College Varuna (Institutional Partner)",
-    type: "Academic Partner",
-    address: "Central Jail Rd, Sikraul",
-    city: "Varanasi",
-    state: "Uttar Pradesh",
-    pincode: "221002",
-    head: "Rinki Singh (Coordinator)",
-    note: "Formal academic collaboration center providing skill-based add-on training for university students.",
-    directionsUrl:
-      "https://www.google.com/maps/search/?api=1&query=Sunbeam+Womens+College+Varuna+Varanasi",
-  },
 ];
 
 export type CourseTrainer = {
@@ -1102,7 +1089,7 @@ export const faqs = [
   },
   {
     q: "Does SEG Academy have other branches or partner centers?",
-    a: "Yes. In addition to our Varanasi headquarters, we have a study center in Khardah, Kolkata (West Bengal) and an institutional academic training partnership with Sunbeam Women's College Varuna in Varanasi.",
+    a: "Yes. In addition to our Varanasi headquarters, we have a regional study center in Khardah, Kolkata (West Bengal).",
   },
   {
     q: "What programs are offered at SEG Academy?",
