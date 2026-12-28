@@ -531,6 +531,14 @@ export function CourseModal({
           >
             <MessageCircle className="h-4 w-4 fill-white" /> Enroll Course
           </button>
+          {course.ctaHref && course.ctaHref.startsWith("/") && (
+            <a
+              href={course.ctaHref}
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 rounded-full bg-brand px-5 py-3 text-sm font-semibold text-white hover:bg-brand-strong transition-colors"
+            >
+              Full Details <ArrowRight className="h-4 w-4" />
+            </a>
+          )}
           <button
             type="button"
             onClick={onClose}

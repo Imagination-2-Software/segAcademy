@@ -11,7 +11,9 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
+import { Route as ApfmRouteImport } from './routes/apfm'
 import { Route as BlogsRouteImport } from './routes/blogs'
+import { Route as BpfmRouteImport } from './routes/bpfm'
 import { Route as BranchListRouteImport } from './routes/branch-list'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DownloadRouteImport } from './routes/download'
@@ -22,9 +24,11 @@ import { Route as FranchiseListRouteImport } from './routes/franchise-list'
 import { Route as LeadershipTeamRouteImport } from './routes/leadership-team'
 import { Route as MoneyMatrixRouteImport } from './routes/money-matrix'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
+import { Route as PtsRouteImport } from './routes/pts'
 import { Route as StudentZoneRouteImport } from './routes/student-zone'
 import { Route as SubsidiaryBrandsRouteImport } from './routes/subsidiary-brands'
 import { Route as TermsRouteImport } from './routes/terms'
+import { Route as TradeWithSatyaRouteImport } from './routes/trade-with-satya'
 import { Route as AboutIndexRouteImport } from './routes/about/index'
 import { Route as AboutDirectorsMessageRouteImport } from './routes/about/directors-message'
 import { Route as AboutMissionVisionRouteImport } from './routes/about/mission-vision'
@@ -55,9 +59,19 @@ const AboutRoute = AboutRouteImport.update({
   path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApfmRoute = ApfmRouteImport.update({
+  id: '/apfm',
+  path: '/apfm',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BlogsRoute = BlogsRouteImport.update({
   id: '/blogs',
   path: '/blogs',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BpfmRoute = BpfmRouteImport.update({
+  id: '/bpfm',
+  path: '/bpfm',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BranchListRoute = BranchListRouteImport.update({
@@ -110,6 +124,11 @@ const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
   path: '/privacy-policy',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PtsRoute = PtsRouteImport.update({
+  id: '/pts',
+  path: '/pts',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const StudentZoneRoute = StudentZoneRouteImport.update({
   id: '/student-zone',
   path: '/student-zone',
@@ -123,6 +142,11 @@ const SubsidiaryBrandsRoute = SubsidiaryBrandsRouteImport.update({
 const TermsRoute = TermsRouteImport.update({
   id: '/terms',
   path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TradeWithSatyaRoute = TradeWithSatyaRouteImport.update({
+  id: '/trade-with-satya',
+  path: '/trade-with-satya',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AboutIndexRoute = AboutIndexRouteImport.update({
@@ -233,7 +257,9 @@ const BlogsIndianStockMarketTopFmcgCompaniesInIndiaRoute =
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRouteWithChildren
+  '/apfm': typeof ApfmRoute
   '/blogs': typeof BlogsRouteWithChildren
+  '/bpfm': typeof BpfmRoute
   '/branch-list': typeof BranchListRoute
   '/contact': typeof ContactRoute
   '/download': typeof DownloadRoute
@@ -244,9 +270,11 @@ export interface FileRoutesByFullPath {
   '/leadership-team': typeof LeadershipTeamRoute
   '/money-matrix': typeof MoneyMatrixRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
+  '/pts': typeof PtsRoute
   '/student-zone': typeof StudentZoneRouteWithChildren
   '/subsidiary-brands': typeof SubsidiaryBrandsRoute
   '/terms': typeof TermsRoute
+  '/trade-with-satya': typeof TradeWithSatyaRoute
   '/about/directors-message': typeof AboutDirectorsMessageRoute
   '/about/mission-vision': typeof AboutMissionVisionRoute
   '/about/overview': typeof AboutOverviewRoute
@@ -269,6 +297,8 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/apfm': typeof ApfmRoute
+  '/bpfm': typeof BpfmRoute
   '/branch-list': typeof BranchListRoute
   '/contact': typeof ContactRoute
   '/download': typeof DownloadRoute
@@ -279,8 +309,10 @@ export interface FileRoutesByTo {
   '/leadership-team': typeof LeadershipTeamRoute
   '/money-matrix': typeof MoneyMatrixRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
+  '/pts': typeof PtsRoute
   '/subsidiary-brands': typeof SubsidiaryBrandsRoute
   '/terms': typeof TermsRoute
+  '/trade-with-satya': typeof TradeWithSatyaRoute
   '/about/directors-message': typeof AboutDirectorsMessageRoute
   '/about/mission-vision': typeof AboutMissionVisionRoute
   '/about/overview': typeof AboutOverviewRoute
@@ -305,7 +337,9 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRouteWithChildren
+  '/apfm': typeof ApfmRoute
   '/blogs': typeof BlogsRouteWithChildren
+  '/bpfm': typeof BpfmRoute
   '/branch-list': typeof BranchListRoute
   '/contact': typeof ContactRoute
   '/download': typeof DownloadRoute
@@ -316,9 +350,11 @@ export interface FileRoutesById {
   '/leadership-team': typeof LeadershipTeamRoute
   '/money-matrix': typeof MoneyMatrixRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
+  '/pts': typeof PtsRoute
   '/student-zone': typeof StudentZoneRouteWithChildren
   '/subsidiary-brands': typeof SubsidiaryBrandsRoute
   '/terms': typeof TermsRoute
+  '/trade-with-satya': typeof TradeWithSatyaRoute
   '/about/directors-message': typeof AboutDirectorsMessageRoute
   '/about/mission-vision': typeof AboutMissionVisionRoute
   '/about/overview': typeof AboutOverviewRoute
@@ -344,7 +380,9 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/about'
+    | '/apfm'
     | '/blogs'
+    | '/bpfm'
     | '/branch-list'
     | '/contact'
     | '/download'
@@ -355,9 +393,11 @@ export interface FileRouteTypes {
     | '/leadership-team'
     | '/money-matrix'
     | '/privacy-policy'
+    | '/pts'
     | '/student-zone'
     | '/subsidiary-brands'
     | '/terms'
+    | '/trade-with-satya'
     | '/about/directors-message'
     | '/about/mission-vision'
     | '/about/overview'
@@ -380,6 +420,8 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/apfm'
+    | '/bpfm'
     | '/branch-list'
     | '/contact'
     | '/download'
@@ -390,8 +432,10 @@ export interface FileRouteTypes {
     | '/leadership-team'
     | '/money-matrix'
     | '/privacy-policy'
+    | '/pts'
     | '/subsidiary-brands'
     | '/terms'
+    | '/trade-with-satya'
     | '/about/directors-message'
     | '/about/mission-vision'
     | '/about/overview'
@@ -415,7 +459,9 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/about'
+    | '/apfm'
     | '/blogs'
+    | '/bpfm'
     | '/branch-list'
     | '/contact'
     | '/download'
@@ -426,9 +472,11 @@ export interface FileRouteTypes {
     | '/leadership-team'
     | '/money-matrix'
     | '/privacy-policy'
+    | '/pts'
     | '/student-zone'
     | '/subsidiary-brands'
     | '/terms'
+    | '/trade-with-satya'
     | '/about/directors-message'
     | '/about/mission-vision'
     | '/about/overview'
@@ -453,7 +501,9 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRouteWithChildren
+  ApfmRoute: typeof ApfmRoute
   BlogsRoute: typeof BlogsRouteWithChildren
+  BpfmRoute: typeof BpfmRoute
   BranchListRoute: typeof BranchListRoute
   ContactRoute: typeof ContactRoute
   DownloadRoute: typeof DownloadRoute
@@ -464,9 +514,11 @@ export interface RootRouteChildren {
   LeadershipTeamRoute: typeof LeadershipTeamRoute
   MoneyMatrixRoute: typeof MoneyMatrixRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
+  PtsRoute: typeof PtsRoute
   StudentZoneRoute: typeof StudentZoneRouteWithChildren
   SubsidiaryBrandsRoute: typeof SubsidiaryBrandsRoute
   TermsRoute: typeof TermsRoute
+  TradeWithSatyaRoute: typeof TradeWithSatyaRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -485,11 +537,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/apfm': {
+      id: '/apfm'
+      path: '/apfm'
+      fullPath: '/apfm'
+      preLoaderRoute: typeof ApfmRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blogs': {
       id: '/blogs'
       path: '/blogs'
       fullPath: '/blogs'
       preLoaderRoute: typeof BlogsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/bpfm': {
+      id: '/bpfm'
+      path: '/bpfm'
+      fullPath: '/bpfm'
+      preLoaderRoute: typeof BpfmRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/branch-list': {
@@ -562,6 +628,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PrivacyPolicyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/pts': {
+      id: '/pts'
+      path: '/pts'
+      fullPath: '/pts'
+      preLoaderRoute: typeof PtsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/student-zone': {
       id: '/student-zone'
       path: '/student-zone'
@@ -581,6 +654,13 @@ declare module '@tanstack/react-router' {
       path: '/terms'
       fullPath: '/terms'
       preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/trade-with-satya': {
+      id: '/trade-with-satya'
+      path: '/trade-with-satya'
+      fullPath: '/trade-with-satya'
+      preLoaderRoute: typeof TradeWithSatyaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/about/': {
@@ -792,7 +872,9 @@ const StudentZoneRouteWithChildren = StudentZoneRoute._addFileChildren(
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRouteWithChildren,
+  ApfmRoute: ApfmRoute,
   BlogsRoute: BlogsRouteWithChildren,
+  BpfmRoute: BpfmRoute,
   BranchListRoute: BranchListRoute,
   ContactRoute: ContactRoute,
   DownloadRoute: DownloadRoute,
@@ -803,9 +885,11 @@ const rootRouteChildren: RootRouteChildren = {
   LeadershipTeamRoute: LeadershipTeamRoute,
   MoneyMatrixRoute: MoneyMatrixRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
+  PtsRoute: PtsRoute,
   StudentZoneRoute: StudentZoneRouteWithChildren,
   SubsidiaryBrandsRoute: SubsidiaryBrandsRoute,
   TermsRoute: TermsRoute,
+  TradeWithSatyaRoute: TradeWithSatyaRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

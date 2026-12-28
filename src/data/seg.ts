@@ -712,7 +712,7 @@ export const courses: Course[] = [
     containImage: true,
     categories: ["Beginner", "Technical Analysis", "Derivatives"],
     ctaText: "Explore Course →",
-    ctaHref: "#contact",
+    ctaHref: "/apfm",
     trainer: {
       name: "Ashish Sir",
       credentials: ["IIT Kanpur Alumni"],
@@ -741,7 +741,7 @@ export const courses: Course[] = [
     containImage: true,
     categories: ["Beginner", "Financial Literacy"],
     ctaText: "Explore Course →",
-    ctaHref: "#contact",
+    ctaHref: "/bpfm",
     modules: [
       "30-Hour Foundation in Stock Market Mechanisms",
       "Understanding Stock Exchanges (NSE, BSE, Regulators & SEBI)",
@@ -763,7 +763,7 @@ export const courses: Course[] = [
     containImage: true,
     categories: ["Technical Analysis", "Advanced Strategies"],
     ctaText: "Explore Course →",
-    ctaHref: "#contact",
+    ctaHref: "/pts",
     trainer: {
       name: "Mr. M. S. Mehdadi",
       credentials: ["Senior Market Mentor"],
@@ -792,7 +792,7 @@ export const courses: Course[] = [
     containImage: true,
     categories: ["Options", "Advanced Strategies", "Risk Management"],
     ctaText: "Explore Course →",
-    ctaHref: "#contact",
+    ctaHref: "/trade-with-satya",
     trainer: {
       name: "Satyajeet Biswas",
       credentials: ["Options Strategist"],

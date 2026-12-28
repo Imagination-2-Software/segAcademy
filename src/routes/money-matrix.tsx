@@ -68,8 +68,8 @@ function MoneyMatrixPage() {
             <div className="grid gap-12 lg:grid-cols-12 lg:gap-14">
               {/* Left Column: Official Program Poster */}
               <div className="lg:col-span-5">
-                <div className="sticky top-28 overflow-hidden rounded-3xl border border-purple-500/25 bg-[#0e041d] p-3 shadow-lift">
-                  <div className="overflow-hidden rounded-2xl bg-black/40">
+                <div className="sticky top-28 overflow-hidden rounded-3xl border border-border bg-white p-3 shadow-lift">
+                  <div className="overflow-hidden rounded-2xl bg-white">
                     <img
                       src={moneyMatrixCourse.image}
                       alt="Money Matrix Program Official Poster - SEG Academy"
