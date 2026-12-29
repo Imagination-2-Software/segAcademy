@@ -111,7 +111,7 @@ function AboutOverviewPage() {
             </div>
           </div>
 
-          <div className="group relative aspect-video overflow-hidden rounded-3xl border border-[#E5DDF0] bg-[#140726] shadow-xl transition-all duration-500 hover:-translate-y-1 hover:border-[#FF8A24]/60 hover:shadow-[0_22px_55px_rgba(53,22,80,0.22),0_0_30px_rgba(255,138,36,0.28)]">
+          <div className="group relative w-full aspect-video overflow-hidden rounded-3xl border border-[#E5DDF0] bg-[#140726] shadow-xl transition-all duration-500 hover:-translate-y-1 hover:border-[#FF8A24]/60 hover:shadow-[0_22px_55px_rgba(53,22,80,0.22),0_0_30px_rgba(255,138,36,0.28)]">
             <video
               src="/videos/overview-02.mp4"
               poster={segSignboardImg}
@@ -121,7 +121,7 @@ function AboutOverviewPage() {
               playsInline
               preload="auto"
               aria-label="SEG Academy Varanasi Headquarters showcase video"
-              className="h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+              className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.03]"
             />
             {/* Theme-Matched Purple & Orange Hover Shine Sweep */}
             <div
