@@ -28,6 +28,20 @@ import { brand } from "@/data/seg";
 import { MarketTickerBar } from "@/components/ticker/MarketTickerBar";
 import { CareersModal } from "@/components/CareersModal";
 
+function handleHomeOrLogoClick(e: React.MouseEvent<HTMLAnchorElement>) {
+  if (typeof window !== "undefined") {
+    if (window.location.pathname === "/") {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      window.dispatchEvent(new CustomEvent("open-seg-enquiry-modal"));
+    } else {
+      try {
+        sessionStorage.setItem("seg_open_enquiry_on_home", "1");
+      } catch {}
+    }
+  }
+}
+
 export function Logo({
   className = "",
   showTagline = true,
@@ -40,6 +54,7 @@ export function Logo({
   return (
     <a
       href="/"
+      onClick={handleHomeOrLogoClick}
       className={`inline-flex min-w-0 items-center ${className}`}
       aria-label={`${brand.name} home`}
     >
@@ -435,7 +450,10 @@ export function Navbar() {
           {/* 1. Home */}
           <a
             href="/"
-            onClick={handleLinkClick}
+            onClick={(e) => {
+              handleLinkClick();
+              handleHomeOrLogoClick(e);
+            }}
             className="rounded-lg px-3 py-1.5 transition-colors duration-150 hover:bg-slate-100/70 hover:text-[#351650]"
           >
             Home
@@ -1105,7 +1123,10 @@ export function Navbar() {
             <li className="py-2.5">
               <a
                 href="/"
-                onClick={handleLinkClick}
+                onClick={(e) => {
+                  handleLinkClick();
+                  handleHomeOrLogoClick(e);
+                }}
                 className="flex items-center justify-between rounded-lg px-2 py-1 text-slate-800 hover:text-[#351650]"
               >
                 <span>Home</span>

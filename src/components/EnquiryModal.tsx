@@ -50,14 +50,18 @@ export function EnquiryModal() {
   const nameInputRef = useRef<HTMLInputElement>(null);
   const previousFocusRef = useRef<HTMLElement | null>(null);
 
-  // 1. Automatic 5-second delay popup on every page load / refresh
+  // 1. Open popup ONLY when triggered via Home or SEG Academy Logo click
   useEffect(() => {
-    const timer = setTimeout(() => {
-      previousFocusRef.current = document.activeElement as HTMLElement;
-      setIsOpen(true);
-    }, 5000);
+    try {
+      if (sessionStorage.getItem("seg_open_enquiry_on_home") === "1") {
+        sessionStorage.removeItem("seg_open_enquiry_on_home");
+        previousFocusRef.current = document.activeElement as HTMLElement;
+        setIsOpen(true);
+      }
+    } catch {
+      // Ignore storage restrictions
+    }
 
-    // Support manual trigger via custom event
     const handleManualOpen = () => {
       previousFocusRef.current = document.activeElement as HTMLElement;
       setIsOpen(true);
@@ -65,7 +69,6 @@ export function EnquiryModal() {
     window.addEventListener("open-seg-enquiry-modal", handleManualOpen);
 
     return () => {
-      clearTimeout(timer);
       window.removeEventListener("open-seg-enquiry-modal", handleManualOpen);
     };
   }, []);
