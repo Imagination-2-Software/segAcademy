@@ -18,7 +18,7 @@ import {
 import { AboutPageLayout } from "@/components/about/AboutPageLayout";
 import { MentorSpotlight } from "@/components/about/MentorSpotlight";
 import { accreditations, branches, brand, courses, rating, teamMembers } from "@/data/seg";
-import academyExteriorImg from "@/assets/academy-exterior.jpg";
+import segSignboardImg from "@/assets/seg-academy-signboard.jpg";
 import academyInteriorImg from "@/assets/academy-interior.jpg";
 import learningJourneyImg from "@/assets/learning-journey.jpg";
 
@@ -111,13 +111,22 @@ function AboutOverviewPage() {
             </div>
           </div>
 
-          <div className="relative overflow-hidden rounded-3xl border border-[#E5DDF0] shadow-xl">
+          <div className="group relative aspect-[4/3] overflow-hidden rounded-3xl border border-[#E5DDF0] shadow-xl transition-all duration-500 hover:-translate-y-1 hover:border-[#FF8A24]/60 hover:shadow-[0_22px_55px_rgba(53,22,80,0.22),0_0_30px_rgba(255,138,36,0.28)]">
             <img
-              src={academyExteriorImg}
-              alt="SEG Academy Varanasi Headquarters exterior"
-              className="h-full w-full object-cover"
+              src={segSignboardImg}
+              alt="SEG Academy Varanasi Headquarters signboard"
+              className="h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.03]"
             />
-            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#241038]/90 via-[#241038]/40 to-transparent p-5 text-white">
+            {/* Theme-Matched Purple & Orange Hover Shine Sweep */}
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 -translate-x-full skew-x-[-20deg] bg-gradient-to-r from-transparent via-[#FF8A24]/25 via-50% to-transparent opacity-0 transition-all duration-1000 ease-out group-hover:translate-x-[200%] group-hover:opacity-100"
+            />
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-[#351650]/15 via-transparent to-[#FF8A24]/15 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+            />
+            <div className="z-10 pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#160826]/95 via-[#241038]/70 to-transparent pt-14 p-5 text-white">
               <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FF8A24] px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">
                 Main Campus
               </span>
